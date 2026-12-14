@@ -6,7 +6,7 @@ Desktop Sharp adds adjustable sharpening to your primary display on Windows 11. 
 
 ## Availability
 
-Desktop Sharp has been submitted to the Microsoft Store and is in certification. It isn’t available to download yet.
+Desktop Sharp is now available. [Get Desktop Sharp on the Microsoft Store](https://apps.microsoft.com/detail/9PC91ZDT660Z).
 
 ## Feedback
 
