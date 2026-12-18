@@ -35,6 +35,6 @@ To uninstall, turn off **Start with Windows** if you enabled it, exit Desktop Sh
 
 ## Feedback
 
-For questions or feedback, use the [Desktop Sharp post in r/WindowsApps](https://www.reddit.com/r/windowsapps/comments/1yjs1d9/desktop_sharp_adjustable_desktop_sharpening_for/). If something isn't working, include your Windows version, whether it affects your primary display, and what you were doing when it happened.
+For questions or feedback, join the [Discord support server](https://discord.gg/eAJXY3XXMe) or use the [Desktop Sharp post in r/WindowsApps](https://www.reddit.com/r/windowsapps/comments/1yjs1d9/desktop_sharp_adjustable_desktop_sharpening_for/). If something isn't working, include your Windows version, whether it affects your primary display, and what you were doing when it happened.
 
 This is the public showcase and user guide. The Microsoft Store is the download source; this repository does not include the application source code or installer.
