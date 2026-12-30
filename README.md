@@ -4,6 +4,8 @@ Desktop Sharp adds adjustable sharpening to your primary display. Use it to brin
 
 **[Get Desktop Sharp on the Microsoft Store](https://apps.microsoft.com/detail/9PC91ZDT660Z)** · [Watch the 38-second demo](https://www.youtube.com/watch?v=_-yigbt6dzs)
 
+[Version history and changelog](CHANGELOG.md)
+
 ## Install and get started
 
 1. Open the Microsoft Store listing, purchase and install the app, then open **Desktop Sharp** from Start.
