@@ -2,7 +2,7 @@
 
 Desktop Sharp adds adjustable sharpening to your primary display. Use it to bring out text and fine detail, then switch it off whenever you prefer the original image. Screen images are processed on your PC and are not saved or uploaded.
 
-**[Get Desktop Sharp on the Microsoft Store](https://apps.microsoft.com/detail/9PC91ZDT660Z)** · [Watch the 38-second demo](https://www.youtube.com/watch?v=_-yigbt6dzs)
+**[Get Desktop Sharp on the Microsoft Store](https://apps.microsoft.com/detail/9PC91ZDT660Z)** · [Watch the 38-second demo](https://www.youtube.com/watch?v=_-yigbt6dzs) · [Watch the Short](https://www.youtube.com/shorts/Hd9qxq27wiM)
 
 [Version history and changelog](CHANGELOG.md)
 
